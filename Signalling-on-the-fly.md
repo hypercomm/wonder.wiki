@@ -24,3 +24,14 @@ This scenario implies that, since the Conversation is hosted by the called party
 * In case Bob accepts Alice invitation, Bob downloads and instantiates Alice’s Messaging Stub in her browser to setup a Transient Channel with Alice’s domain Messaging Server
 * As soon as the Transient Channel is established, Bob can send an ACCEPTED message to Alice containing her SDP offer. 
 * Since Alice is connected in the same Message Server via her Domain Channel, she will receive Bob’s SDP and the media and/or data streams can be directly connected between the two browsers.
+
+![Conversation Hosted by calling peer](https://github.com/hypercomm/wonder/raw/master/images/Conversation%20Hosted%20by%20calling%20peer.png)
+
+**Conversation Hosted by calling peer**
+
+The signaling on-the-fly concept can also be applied to support interoperability with legacy networks (e.g. IMS and PSTN) by using a Messaging GW that will convert the signaling protocol used in the WebRTC device into the signaling protocol used in the legacy network.
+
+![Interworking with Legacy networks, e.g. IMS](https://github.com/hypercomm/wonder/raw/master/images/Interworking%20with%20Legacy%20networks%2C%20e.g.%20IMS.png)
+
+**Interworking with Legacy networks, e.g. IMS**
+
