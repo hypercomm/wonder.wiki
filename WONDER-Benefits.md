@@ -2,10 +2,10 @@ The WONDER library assumes there won’t be a standard WebRTC signaling protocol
 
 ![Triangle Network Topology](https://github.com/hypercomm/wonder/raw/master/images/Triangle%20Network%20Topology.png)
 
-	**Triangle Network Topology**
+**Triangle Network Topology**
 
 ![Trapezoid Network Topology](https://github.com/hypercomm/wonder/raw/master/images/Trapezoid%20Network%20Topology.png)
 
-	**Trapezoid Network Topology**
+**Trapezoid Network Topology**
 
 To achieve such compelling benefits, the WONDER library implements the novel [signaling on-the-fly](Signalling-on-the-fly) concept.
