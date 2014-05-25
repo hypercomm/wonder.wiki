@@ -15,6 +15,8 @@ Let’s use the classic Alice and Bob example to better explain the concept assu
 * Since Bob is connected in the same Message Server via his Domain Channel, he will receive Alice’s invitation in his Browser. If Bob accepts the invitation, an Accepted message containing Bob SDP response will be send to Alice.
 * As soon as Alice’s browser receives Bob’s SDP, the media and/or data streams can be directly connected between the two browsers.
 
+![signalling on-the-fly concept](https://github.com/hypercomm/wonder/raw/master/images/signalling-on-the-fly.png)
+
 This scenario implies that, since the Conversation is hosted by the called party by using its Messaging server, the called party domain is spending more resources than the calling party domain. In case this solution is not acceptable, Conversations can also be hosted by calling parties. The main differences are:
 
 * A notification restful service endpoint is asserted from Bob’s IdP which is used to push an invitation message towards Bob device,
