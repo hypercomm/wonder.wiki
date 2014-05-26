@@ -1,1 +1,1 @@
-Check [WONDER API Documentation](https://github.com/hypercomm/wonder/raw/gh-pages/index.html)
+Check [WONDER API Documentation](https://github.com/hypercomm/wonder/blob/gh-pages/index.html)
