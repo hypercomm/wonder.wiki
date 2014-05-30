@@ -15,7 +15,7 @@ Let’s use the classic Alice and Bob example to better explain the concept assu
 * Since Bob is connected in the same Message Server via his Domain Channel, he will receive Alice’s invitation in his Browser. If Bob accepts the invitation, an Accepted message containing Bob SDP response will be send to Alice.
 * As soon as Alice’s browser receives Bob’s SDP, the media and/or data streams can be directly connected between the two browsers.
 
-![signalling on-the-fly concept](https://github.com/hypercomm/wonder/raw/master/images/signalling-on-the-fly.png)
+![signalling on-the-fly concept](https://github.com/hypercomm/wonder/raw/master/docs/images/signalling-on-the-fly.png)
 
 This scenario implies that, since the Conversation is hosted by the called party by using its Messaging server, the called party domain is spending more resources than the calling party domain. In case this solution is not acceptable, Conversations can also be hosted by calling parties. The main differences are:
 
@@ -25,13 +25,13 @@ This scenario implies that, since the Conversation is hosted by the called party
 * As soon as the Transient Channel is established, Bob can send an ACCEPTED message to Alice containing her SDP offer. 
 * Since Alice is connected in the same Message Server via her Domain Channel, she will receive Bob’s SDP and the media and/or data streams can be directly connected between the two browsers.
 
-![Conversation Hosted by calling peer](https://github.com/hypercomm/wonder/raw/master/images/Conversation%20Hosted%20by%20calling%20peer.png)
+![Conversation Hosted by calling peer](https://github.com/hypercomm/wonder/raw/master/docs/images/Conversation%20Hosted%20by%20calling%20peer.png)
 
 **Conversation Hosted by calling peer**
 
 The signaling on-the-fly concept can also be applied to support interoperability with legacy networks (e.g. IMS and PSTN) by using a Messaging GW that will convert the signaling protocol used in the WebRTC device into the signaling protocol used in the legacy network.
 
-![Interworking with Legacy networks, e.g. IMS](https://github.com/hypercomm/wonder/raw/master/images/Interworking%20with%20Legacy%20networks%2C%20e.g.%20IMS.png)
+![Interworking with Legacy networks, e.g. IMS](https://github.com/hypercomm/wonder/raw/master/docs/images/Interworking%20with%20Legacy%20networks%2C%20e.g.%20IMS.png)
 
 **Interworking with Legacy networks, e.g. IMS**
 
