@@ -12,11 +12,11 @@ The **Resource **class represents the digital assets that are shared among parti
 
 The **Data Codec** is used by Resources that are shared on top of the Data Channel, like file sharing and Textual Chat, to decode and encode the data in a consistent way by all the peers. The Data Codec may also be downloaded on-the-fly by the peers.
 
-![Main WONDER Classes](https://github.com/hypercomm/wonder/raw/master/images/Main%20WONDER%20Classes.png)
+![Main WONDER Classes](https://github.com/hypercomm/wonder/raw/master/docs/images/Main%20WONDER%20Classes.png)
 
 **Main WONDER Classes**
 
-![Overview and dependencies of the Main WONDER API classes](https://github.com/hypercomm/wonder/raw/master/images/Overview%20and%20dependencies%20of%20the%20Main%20WONDER%20API%20classes.png)
+![Overview and dependencies of the Main WONDER API classes](https://github.com/hypercomm/wonder/raw/master/docs/images/Overview%20and%20dependencies%20of%20the%20Main%20WONDER%20API%20classes.png)
 
 **Overview and dependencies of the Main API classes**
 
