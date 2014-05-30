@@ -1,10 +1,10 @@
 The main WONDER entities to support signalling on-the-fly for conversational services are the following:
 
-The **Identity ** represents a user and contains all information needed to support Conversation services including the service endpoint to retrieve the protocol stack (Messaging Stub) that will be used to establish a signalling channel with the Identity domain messaging server. The Identity entity extends the current Identity concept defined in WebRTC specification [25] to support seamless interoperability by using the Signalling on-the-fly mechanism. The MessagingStub implements the protocol Stack used to communicate with a certain Messaging server.
+The **Identity** represents a user and contains all information needed to support Conversation services including the service endpoint to retrieve the protocol stack (Messaging Stub) that will be used to establish a signalling channel with the Identity domain messaging server. The Identity entity extends the current Identity concept defined in WebRTC specification [25] to support seamless interoperability by using the Signalling on-the-fly mechanism. The MessagingStub implements the protocol Stack used to communicate with a certain Messaging server.
 
-The **Message ** is used to exchange all data needed to setup, update and close media and data connection between peers via the Messaging Server. It may also be used for other purposes e.g. presence information management.
+The **Message** is used to exchange all data needed to setup, update and close media and data connection between peers via the Messaging Server. It may also be used for other purposes e.g. presence information management.
 
-The **Conversation **class manages all participants including the setup, update or close of media and data connections.
+The **Conversation** class manages all participants including the setup, update or close of media and data connections.
 
 The **Participant** class handles all operations needed to manage the participation of an Identity (User) in a conversation including the WebRTC PeerConnection functionalities. The Local Participant is associated with the Identity that is using the Browser while the Remote Participant is associated to remote Identities (users) involved in the conversation.
 
