@@ -1,1 +1,1 @@
-Check [WONDER API Documentation](https://raw.githack.com/hypercomm/wonder/master/api/index.html)
+Check [WONDER API Documentation](https://raw.githack.com/hypercomm/wonder/master/docs/api/index.html)
