@@ -78,9 +78,9 @@ onSetSessionDescriptionSuccess = function(){console.log(“Session description s
 
 
 App initialization includes:
-* It uses the IdP to create an Identity object from the entered URI
-* It resolves the Identity, i.e. downloads the corresponding messagingStub for the users domain.
-* It establishes the connection between the stub and the domains Messaging Server.
+* to use the IdP to create an Identity object from the entered URI
+* to resolve the Identity, i.e. downloads the corresponding messagingStub for the users domain.
+* to establishe the connection between the stub and the domains Messaging Server.
 
 ```
 function login() {
@@ -107,7 +107,7 @@ function login() {
 }
 ```
 
-This method performs all required actions to establish the communication with the user(s), represented by the entered URI(s). This includes:
+The needed code to setup a Conversation is provided below and it includes:
 * Requesting access to local media sources (camera, microphone)
 * Resolving of the target URI(s) and downloading of the corresponding messagingStub(s)
 * Connection of the stub(s) with the target domains
@@ -125,7 +125,7 @@ this.onMessage.bind(this), iceServers);
 }
 ```
 
-This method is the callback for incoming Wonder messages. In this minimal example, it just handles incoming Invitations and Bye messages. 
+The source code to handle incoming Wonder messages is provided below. In this minimal example, it just handles incoming Invitations and Bye messages. 
 On incoming invitations, a confirmation dialog is displayed with the options to accept or reject the call. The Bye handling just performs some cleanup actions.
 
 ```
@@ -154,7 +154,7 @@ this.onRTCEvt.bind(this), this.onMessage.bind(this), iceServers, constraints);
 };
 ```
 
-This method is the callback for RTC Events. These events are triggered by the WebRTC engine in the browser as result of the ICE negotiations between the peers.
+The source code below is the callback for RTC Events. These events are triggered by the WebRTC engine in the browser as result of the ICE negotiations between the peers.
 The main events to handle are the “onaddstream”, which indicates that a remote stream was added to the RTCPeerConnection and the “onaddlocalstream” which is the counterpart for locally added streams.
 The implemented actions just assign the streams to the corresponding video-tags of the html page.
 
@@ -173,7 +173,7 @@ function onRTCEvt(event, evt) {
 };
 ```
 
-This method ends the established communication and performs some cleanup. Main instruction is “conversation.bye()” which sends a BYE message to the peer and takes care of the RTCPeerConnection and local media cleanup.
+The following method ends the established communication and performs some cleanup. Main instruction is “conversation.bye()” which sends a BYE message to the peer and takes care of the RTCPeerConnection and local media cleanup.
 
 ```
 function hangup() {
