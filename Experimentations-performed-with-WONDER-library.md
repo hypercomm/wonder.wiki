@@ -14,3 +14,5 @@ Also, other relevant use cases like OSS/BSS related use cases were not covered b
 
 Conversations involving multiple participants were experienced by using the **Fully Meshed topology with Hosting**.
 In this experimentation all peers have direct media and data streams established with all remaining peers and a single Hosting Messaging server is used i.e. all peers have a signaling channel established with the same Messaging Serve. The tests were successful performed in PTIN Web centric domain and DT Web centric domain for Enriched Conversations featuring Audio, Video, Chat, File Sharing and Screen Sharing. For IMS based domains the tests were not performed since the algorithm used would imply very high effort (months or even years) and probably it would not work with standard IMS endpoints. 
+
+![WONDER Experimentation Results Summary](https://github.com/hypercomm/wonder/raw/master/docs/images/experimentation%20results%20tables.png)
