@@ -1,4 +1,4 @@
-A Messaging Stub for a certain domain acts as the “glue” between the WONDER messages and the message-format and signalling protocol of a certain domain. It implements the domain specific part of the signalling. The overall concept is that applications just deal with the specified WONDER messages and don’t need to care about the details of signalling.
+A [Messaging Stub](Overview-of-WONDER-Classes#messagingstub) for a certain domain acts as the “glue” between the WONDER messages and the message-format and signalling protocol of a certain domain. It implements the domain specific part of the signalling. The overall concept is that applications just deal with the specified WONDER messages and don’t need to care about the details of signalling.
 The main translation job shall be done by the implementation of the MessagingStubs. There are 3 methods that a developer has to implement.
 
 ```
@@ -78,4 +78,44 @@ representations in the from and to fields of the Wonder message. */
 			});
 		});
 	};
+```
+
+### The sendMessage() method
+
+The sendMessage() method plays a central role. All outgoing messages must be translated to the domain specific protocol and then be send via the connectivity that was established in the connect() method before.
+
+```
+MessagingStub_SimpleWebSocket.prototype.sendMessage = function (message) {
+    /* Here, the very simple “translation”/wrapping into the domain specific 
+	message format happens. The WONDER message is just put to the body-field of 
+	the surrounding full_message.*/ 
+    var full_message = new Object();
+    full_message.type = "message";
+    full_message.body = message;
+    
+    /* From and To Identities are changed into strings containing rtcIdentities */
+    message.from = message.from.rtcIdentity;
+    if (message.to instanceof Array) {
+        message.to.every(function (element, index, array) {
+            array[index] = element.rtcIdentity;
+        });
+        full_message.to = message.to[0];
+    } else {
+        message.to = new Array(message.to.rtcIdentity);
+        full_message.to = message.to[0];
+    }
+    // send via the websocket that was established in connect()
+    this.websocket.send(JSON.stringify(full_message));
+};
+```
+### The disconnect() method
+
+The disconnect() method is for closing and cleaning up the communication channel that was established in the connect() method before. Any signalling that is potentially required by the MessagingServer of the certain domain to cleanly shutdown the communication should be done here.
+For our simple Websocket example the simplest implementation is to just close the Websocket as shown in the attached example.
+
+```
+MessagingStub_SimpleWebSocket.prototype.disconnect = function() {
+	this.websocket.close();
+	this.websocket = null;
+};
 ```
