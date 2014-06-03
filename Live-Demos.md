@@ -10,4 +10,4 @@ _Explain how two set up conversations between domains_
 
 ### Aknowledgments
 
-WONDER demos are kindly hosted by University of Patras [OSIMS Tesbed](http://nam.ece.upatras.gr/ppe/?q=node/2)
+WONDER demos are kindly hosted by University of Patras [OSIMS Tesbed](http://nam.ece.upatras.gr/ppe/)
