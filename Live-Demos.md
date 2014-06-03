@@ -1,7 +1,9 @@
-[WONDER App demo for Vertx.io based Domain](http://150.140.184.246:4443/)
+[WONDER App demo for Vertx.io based Domain (vertx.wonder)](http://150.140.184.246:4443/)
 
-[WONDER App demo for node.js based Domain](http://150.140.184.247:8088/phase2/apps/web/index_miguel.html)
+[WONDER App demo for node.js based Domain (nodejs.wonder)](http://150.140.184.247:8088/phase2/apps/web/index_miguel.html)
 
+[WONDER App demo for IMS based Domain (imsserver.ece.upatras.gr)](http://150.140.184.247:8088/phase2/apps/ims/imsdt/)
 
+[WONDER App demo for Asterisk based Domain(asterisk.wonder)]( )
 
 
