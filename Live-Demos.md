@@ -4,6 +4,5 @@
 
 [WONDER App demo for IMS based Domain (imsserver.ece.upatras.gr)](http://150.140.184.247:8088/phase2/apps/ims/imsdt/)
 
-[WONDER App demo for Asterisk based Domain(asterisk.wonder)]( )
-
+_WONDER App demo for Asterisk based Domain(asterisk.wonder)(coming soon)_
 
