@@ -6,3 +6,4 @@
 
 _WONDER App demo for Asterisk based Domain(asterisk.wonder)(coming soon)_
 
+_Explain how two set up conversations between domains_
