@@ -1,9 +1,9 @@
 The WONDER library was used in different experimentations to validate the [signalling on-the-fly](signalling-on-the-fly) concept and to evaluate what is the best approach to deliver new WebRTC services. Experimentations were performed by using a OpenIMS based testbed effectively operated by University of Patras in the OpenLab project. The Testbed was extended and configured to emulate four different WebRTC domains, namely:
 
-1. DT IMS domain operated by DT Labs that uses a WebSocket-based JSON signaling protocol that is translated into SIP protocol by a IMS-Signaling GW. The IMS-Client acts as a SIP user agent and provides a JSON based API to the web-frontend. The main role of the IMS-client is to map this JSON API to SIP and vice-versa. Therefore there is no need for any SIP library in the browser.
-1. The DT pure Web Domain uses a JSON over WebSockets provided by a Node.js message server. 
-1. The PT-SIP domain uses SIP over WebSocket signaling protocol and it uses a non-IMS infrastructures backend based on Doubango SIPML5 and Webrtc2sip gateway [16] solution integrated with Asterisk VoIP platform
-1. The PT pure Web domain uses a JSON over WebSockets signaling protocol provided by a vertx.io Message Server.
+1. _imsserver.ece.upatras.gr_ domain that uses a WebSocket-based JSON signaling protocol that is translated into SIP protocol by a IMS-Signaling GW provided by Deutsche Telekom Labs. The IMS-Client acts as a SIP user agent and provides a JSON based API to the web-frontend. The main role of the IMS-client is to map this JSON API to SIP and vice-versa. Therefore there is no need for any SIP library in the browser.
+1. _The nodejs.wonder domain_ uses a JSON over WebSockets provided by a Node.js message server. 
+1. The _asterisk.wonder domain_ uses SIP over WebSocket signaling protocol and it uses a non-IMS infrastructures backend based on Doubango SIPML5 and Webrtc2sip gateway solution integrated with Asterisk VoIP platform
+1. The _vertx.wonder domain_ uses a JSON over WebSockets signaling protocol provided by a vertx.io Message Server.
 
 In general inter-domain experimentations were very successful, demonstrating that the signalling on-the-fly concept can be used to enable seamless interoperability between any WebRTC domains with no use of Network to Network Interface (NNI) standard protocols. A standard and protocol-agnostic Javascript API, like the WONDER API, should be used instead, promoting portability of Applications among different back-end solutions. Such approach, also benefits service providers by minimising dependencies between Applications and back-end vendors.
 
