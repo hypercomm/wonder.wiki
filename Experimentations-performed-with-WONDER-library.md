@@ -1,7 +1,7 @@
 The WONDER library was used in different experimentations to validate the [signalling on-the-fly](signalling-on-the-fly) concept and to evaluate what is the best approach to deliver new WebRTC services. Experimentations were performed by using a OpenIMS based testbed effectively operated by University of Patras in the OpenLab project. The Testbed was extended and configured to emulate four different WebRTC domains, namely:
 
 1. _**imsserver.ece.upatras.gr**_ domain that uses a WebSocket-based JSON signaling protocol that is translated into SIP protocol by a IMS-Signaling GW provided by Deutsche Telekom Labs. The IMS-Client acts as a SIP user agent and provides a JSON based API to the web-frontend. The main role of the IMS-client is to map this JSON API to SIP and vice-versa. Therefore there is no need for any SIP library in the browser.
-1. _**The nodejs.wonder**_ domain uses a JSON over WebSockets provided by a Node.js message server. 
+1. The _**nodejs.wonder**_ domain uses a JSON over WebSockets provided by a Node.js message server. 
 1. The _**asterisk.wonder**_ domain uses SIP over WebSocket signaling protocol and it uses a non-IMS infrastructures backend based on Doubango SIPML5 and Webrtc2sip gateway solution integrated with Asterisk VoIP platform
 1. The _**vertx.wonder**_ domain uses a JSON over WebSockets signaling protocol provided by a vertx.io Message Server.
 
