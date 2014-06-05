@@ -11,7 +11,7 @@ This Application uses a JSON over WebSockets signaling protocol provided by a no
 Tips:
 Same as above provided for vertx.wonder domain.
 
-### [WONDER App for _**IMS **_Domain (imsserver.ece.upatras.gr)](http://150.140.184.247:8088/phase2/apps/ims/imsdt/)
+### [WONDER App for _**IMS **_ Domain (imsserver.ece.upatras.gr)](http://150.140.184.247:8088/phase2/apps/ims/imsdt/)
 This Application uses a WebSocket-based JSON signaling protocol that is translated into SIP protocol by a IMS-Signaling GW provided by Deutsche Telekom Labs. The IMS-Client acts as a SIP user agent and provides a JSON based API to the web-frontend. The main role of the IMS-client is to map this JSON API to SIP and vice-versa. Therefore there is no need for any SIP library in the browser.
 
 A few tips and known limitations:
