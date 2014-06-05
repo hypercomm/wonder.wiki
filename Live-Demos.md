@@ -1,12 +1,27 @@
-[WONDER App demo for Vertx.io based Domain (vertx.wonder)](http://150.140.184.246:4443/)
+### [WONDER App for _**vertx.wonder**_ Domain](http://150.140.184.246:4443/)
+This Application uses a JSON over WebSockets signaling protocol provided by a vertx.io Message Server.
+A few tips:
+* You may use any username for login.
+* To setup a conversation with a user from another domain, you have to provide the full address including the domain name e.g. "alice@vertx.wonder"
+* To setup multiparty conversations just use ";" between different users you want to invite e.g. "alice;bob"
+* Multiparty conversations between different domains: coming soon!
 
-[WONDER App demo for node.js based Domain (nodejs.wonder)](http://150.140.184.247:8088/phase2/apps/web/index_miguel.html)
+### [WONDER App for **_nodejs.wonder_** domain](http://150.140.184.247:8088/phase2/apps/web/index_miguel.html)
+This Application uses a JSON over WebSockets signaling protocol provided by a nodejs Message Server.
+Tips:
+Same as above provided for vertx.wonder domain.
 
-[WONDER App demo for IMS based Domain (imsserver.ece.upatras.gr)](http://150.140.184.247:8088/phase2/apps/ims/imsdt/)
+### [WONDER App for _**IMS **_Domain (imsserver.ece.upatras.gr)](http://150.140.184.247:8088/phase2/apps/ims/imsdt/)
+This Application uses a WebSocket-based JSON signaling protocol that is translated into SIP protocol by a IMS-Signaling GW provided by Deutsche Telekom Labs. The IMS-Client acts as a SIP user agent and provides a JSON based API to the web-frontend. The main role of the IMS-client is to map this JSON API to SIP and vice-versa. Therefore there is no need for any SIP library in the browser.
 
-_WONDER App demo for Asterisk based Domain(asterisk.wonder)(coming soon)_
+A few tips and known limitations:
+* available usernames for login:
+  
+* To setup a conversation with a user from another domain, you have to provide the full address including the domain name e.g. "alice@nodejs.wonder"
+* Multiparty conversations are not supported
 
-_Explain how two set up conversations between domains_
+### WONDER App for _**Asterisk **_Domain(asterisk.wonder)
+(coming soon)
 
 ### Aknowledgments
 
