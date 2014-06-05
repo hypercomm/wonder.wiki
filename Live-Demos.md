@@ -2,7 +2,7 @@
 This Application uses a JSON over WebSockets signaling protocol provided by a vertx.io Message Server.
 A few tips:
 * You may use any username for login.
-* To setup a conversation with a user from another domain, you have to provide the full address including the domain name e.g. "alice@vertx.wonder"
+* To setup a conversation with a user from another domain, you have to provide the full address including the domain name e.g. "alice@nodejs.wonder"
 * To setup multiparty conversations just use ";" between different users you want to invite e.g. "alice;bob"
 * Multiparty conversations between different domains: coming soon!
 
