@@ -20,7 +20,7 @@ A few tips and known limitations:
 * To setup a conversation with a user from another domain, you have to provide the full address including the domain name e.g. "alice@nodejs.wonder"
 * Multiparty conversations are not supported
 
-### WONDER App for _**Asterisk **_Domain(asterisk.wonder)
+### WONDER App for _asterisk.wonder_ Domain (asterisk.wonder)
 (coming soon)
 
 ### Aknowledgments
