@@ -2,6 +2,8 @@ The following shows a complete example of the necessary code for a bidirectional
 
 ### HTML code
 
+This code can be found [here](https://github.com/hypercomm/wonder/blob/master/src/apps/mini/mini.html)
+
 ```
 <html>
     <head>
@@ -39,6 +41,8 @@ The following shows a complete example of the necessary code for a bidirectional
 </html>
 ```
 ### Javascript 
+
+This code can be found [here](https://github.com/hypercomm/wonder/blob/master/src/apps/mini/mini.js)
 
 ```
 var localVideo;
