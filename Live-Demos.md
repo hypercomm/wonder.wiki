@@ -1,7 +1,7 @@
 Currently WONDER demos only work with Google Chrome browser
 
 ### [WONDER App for _**vertx.wonder**_ Domain](http://150.140.184.246:4443/)
-This Application uses a JSON over WebSockets signaling protocol provided by a vertx.io Message Server.
+This Application uses a JSON over WebSockets signaling protocol provided by a [vert.x Message Server](https://github.com/hypercomm/vertx).
 A few tips:
 * You may use any username for login.
 * To setup a conversation with a user from another domain, you have to provide the full address including the domain name e.g. "alice@nodejs.wonder"
