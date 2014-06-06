@@ -1,3 +1,5 @@
+Currently WONDER demos only work with Google Chrome browser
+
 ### [WONDER App for _**vertx.wonder**_ Domain](http://150.140.184.246:4443/)
 This Application uses a JSON over WebSockets signaling protocol provided by a vertx.io Message Server.
 A few tips:
@@ -15,8 +17,7 @@ Same as above provided for vertx.wonder domain.
 This Application uses a WebSocket-based JSON signaling protocol that is translated into SIP protocol by a IMS-Signaling GW provided by Deutsche Telekom Labs. The IMS-Client acts as a SIP user agent and provides a JSON based API to the web-frontend. The main role of the IMS-client is to map this JSON API to SIP and vice-versa. Therefore there is no need for any SIP library in the browser.
 
 A few tips and known limitations:
-* available usernames for login:
-  
+* available usernames for login: bob/bob and wonder/wonder 
 * To setup a conversation with a user from another domain, you have to provide the full address including the domain name e.g. "alice@nodejs.wonder"
 * Multiparty conversations are not supported
 
