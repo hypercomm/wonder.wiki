@@ -9,7 +9,7 @@ WONDER environment is very simple. All you need is:
             "messagingStubURL": "http://yourdomain/path/MessagingStub_PTIN.js",//Address to be configured
 ```
 
-1. Configure the Messaging Server address in the messaging stub. Example from PTIN_MessagingStub.js:
+1. Configure the Messaging Server address in the messaging stub. Example from MessagingStub_PTIN.js:
 
 ```
 	this.eventbus = new vertx.EventBus('http://yourdomain/eventbus'); // Vert.x Messaging Server address to be configured
