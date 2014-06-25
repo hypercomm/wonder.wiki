@@ -25,7 +25,7 @@ var idp_options =
 	{
 		protocol : "http", 
 		domain : "yourdomain", // to be configured
-		port : '4040', //to be configured
+		port : 'yourport', //to be configured
 		path: "/idp/index.php?jsonp=returnIdentity&filter_rtcIdentity=" //to be configured
 	};
 
