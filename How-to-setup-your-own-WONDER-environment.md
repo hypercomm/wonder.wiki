@@ -21,12 +21,12 @@ this.eventbus = new vertx.EventBus('http://yourdomain/eventbus'); // Vert.x Mess
 // Default IDP options, if nothing is given on application layer
 // points to simple domain-based idp 
 var idp_options = 
-       {
+      {
 		protocol : "http", 
 		domain : "yourdomain", // to be configured
 		port : 'yourport', //to be configured
 		path: "/idp/index.php?jsonp=returnIdentity&filter_rtcIdentity=" //to be configured
-	};
+      };
 
 ```
 
