@@ -37,6 +37,7 @@ The IdP is a basic implementation of an identity provider. Its main purpose is t
 ### MessagingStub 
 The MessagingStub implements the protocol Stack used to communicate with a certain Messaging server. It defines a set of methods that must be implemented in order to support a new domain:
 
+```
 connect()
 Creates the connection, connects to the server and establish the callback to the listeners on new message. 
 
@@ -45,32 +46,39 @@ Disconnects from the server.
 
 sendMessage(message)
 Sends the specified message. 
+```
 
 ### Message 
 This class is a data-holder for all messages that are sent between the domains.
 Each message is comprised by a Header and a Body. The following Message Header attributes are defined:
 			
-'''type			Type of the Message 
+```
+type			Type of the Message 
 from			Sender of the message
 to			Recipients of the message
-context			ID of the conversation.'''
+context			ID of the conversation.
+```
 
 The following Message Types are defined:
 
-´´´INVITATION	Message to invite a peer to a conversation.
+```
+INVITATION	Message to invite a peer to a conversation.
 ACCEPTED	Answer for conversation accepted.
 CONNECTIVITY_CANDIDATE	Message contains ICE connectivity candidate
 NOT_ACCEPTED	Answer for conversation not accepted.
 CANCEL	Message to cancel an invitation
 BYE	Message to finish the communication with a peer
 UPDATE	Message to Update conversation with a new Resource, a new Participant, or to remove existing Resource or existing Participant
-UPDATED	Answer to add a new Resource´´´
+UPDATED	Answer to add a new Resource
+```
 
 The Message body will depend on the Message Type, e.g. the Invitation messages body will contain:
 			
-´´´connectionDescription		SDP 
+```
+connectionDescription		SDP 
 hosting				The peer that provides the Message Server
-datacodecs			In case DataChannel based resources are shared´´´
+datacodecs			In case DataChannel based resources are shared
+```
 
 ### MessageFactory 
 This class creates WONDER-compliant messages. 
