@@ -62,14 +62,13 @@ context			ID of the conversation.
 The following Message Types are defined:
 
 ```
-INVITATION	Message to invite a peer to a conversation.
-ACCEPTED	Answer for conversation accepted.
+INVITATION		Message to invite a peer to a conversation.
+ACCEPTED		Answer for conversation accepted.
 CONNECTIVITY_CANDIDATE	Message contains ICE connectivity candidate
-NOT_ACCEPTED	Answer for conversation not accepted.
-CANCEL	Message to cancel an invitation
-BYE	Message to finish the communication with a peer
-UPDATE	Message to Update conversation with a new Resource, a new Participant, or to remove existing Resource or existing Participant
-UPDATED	Answer to add a new Resource
+NOT_ACCEPTED		Answer for conversation not accepted.
+BYE			Message to finish the communication with a peer
+UPDATE			Message to Update conversation by adding or removing a Resource
+UPDATED			Answer to Message UPDATE
 ```
 
 The Message body will depend on the Message Type, e.g. the Invitation messages body will contain:
