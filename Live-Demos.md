@@ -1,6 +1,8 @@
 Currently WONDER demos only work with Google Chrome browser
 
-### [WONDER App for _**vertx.wonder**_ Domain](http://150.140.184.246:4040/WonderSvn/phase2/apps/web/index_ptin.html)
+**_Currently Demos are not Available_**
+
+<!-- ### [WONDER App for _**vertx.wonder**_ Domain](http://150.140.184.246:4040/WonderSvn/phase2/apps/web/index_ptin.html)
 This Application uses a JSON over WebSockets signaling protocol provided by a [vert.x Message Server](https://github.com/hypercomm/vertx).
 A few tips:
 * You may use any username for login.
@@ -26,4 +28,4 @@ A few tips and known limitations:
 
 ### Aknowledgments
 
-WONDER demos are kindly hosted by University of Patras [OSIMS Tesbed](http://nam.ece.upatras.gr/ppe/)
+WONDER demos are kindly hosted by University of Patras [OSIMS Tesbed](http://nam.ece.upatras.gr/ppe/) -->
